@@ -1,0 +1,15 @@
+{
+  "features": [
+    "winlog.event_data.CallTrace",
+    "winlog.event_data.TargetImage",
+    "winlog.event_data.LogonId",
+    "winlog.event_data.TargetProcessGUID",
+    "process.executable",
+    "rule.name",
+    "file.pe.original_file_name",
+    "sysmon.file.is_executable",
+    "registry.path",
+    "process.parent.pid"
+  ],
+  "threshold": 0.5
+}
