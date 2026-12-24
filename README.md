@@ -16,16 +16,16 @@ The model analyses processed CSV event logs and classifies each event as ransomw
 ![Upload page](Images/1.png)
 
 ### Detection Overview
-![Detection overview](/images/2.png)
+![Detection overview](Images/2.png)
 
 ### Model Performance (10 features)
-![Model performance](/images/3.png)
+![Model performance](Images/3.png)
 
 ### SHAP Analysis (baseline model)
-![SHAP beeswarm](/images/4.png)
+![SHAP beeswarm](Images/4.png)
 
 ### Local Explanation
-![Local explanation](/images/5.png)
+![Local explanation](Images/5.png)
 
 ### EMTVR Feature Ranking
-![EMTVR ranking](images/6.png)
+![EMTVR ranking](Images/6.png)
