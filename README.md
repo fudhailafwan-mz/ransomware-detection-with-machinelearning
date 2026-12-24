@@ -1,24 +1,31 @@
-# 🛡️ Ransomware Detection with Machine Learning
+# 🛡️ XplainRansom: Ransomware Detection with Machine Learning
+
+Hybrid Explainable AI for ransomware detection using Random Forest.
 
 ## 📚 About Data
-This project detects ransomware using machine learning.
-
-Dataset: [dataset name](dataset-link), with [number] records and [number] features.
+The model analyses processed CSV event logs and classifies each event as ransomware or goodware. The baseline model uses 47 features.
 
 ## 💡 Highlights
-- Best model: [algorithm] with [ ]% accuracy
-- Precision: [ ]% and recall: [ ]%
-- Most important features: [feature names]
-
-## ✏️ Data Wrangling
-Steps used to prepare the data:
-- [e.g. removed missing values and duplicates]
-- [e.g. selected important features]
-- [e.g. split into training and testing sets]
-
-📍 Code: [View code](FILE-NAME)
+- Reduced features from 47 to 10 (78.72% reduction) using EMTVR
+- Combined four explainable AI methods: SHAP, LIME, PDP and PFI
+- Final model: 96.73% accuracy, 91.02% precision, 71.03% recall, 79.79% F1 score and 95.84% ROC-AUC
 
 ## 📊 Visualization
-Results from the model:
 
-![Results](results.png)
+### Upload Dataset
+![Upload page](images/upload.png)
+
+### Detection Overview
+![Detection overview](images/overview.png)
+
+### Model Performance (10 features)
+![Model performance](images/performance.png)
+
+### SHAP Analysis (baseline model)
+![SHAP beeswarm](images/shap.png)
+
+### Local Explanation
+![Local explanation](images/local.png)
+
+### EMTVR Feature Ranking
+![EMTVR ranking](images/emtvr.png)
