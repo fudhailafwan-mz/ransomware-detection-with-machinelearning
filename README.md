@@ -13,7 +13,7 @@ The model analyses processed CSV event logs and classifies each event as ransomw
 ## 📊 Visualization
 
 ### Upload Dataset
-![Upload page](images/1.png)
+![Upload page](Images/1.png)
 
 ### Detection Overview
 ![Detection overview](/images/2.png)
