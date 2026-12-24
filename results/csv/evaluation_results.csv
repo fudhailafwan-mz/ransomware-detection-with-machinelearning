@@ -1,0 +1,2 @@
+,F1,Recall,Precision,AP,ROC-AUC
+Model akhir (10 feature),0.798,0.71,0.91,0.833,0.958
