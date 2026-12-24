@@ -1,4 +1,4 @@
-# 🛡️ XplainRansom: Ransomware Detection with Machine Learning
+# 🛡️ XplainRansom: Ransomware Detection Based on behavioral analysis with Machine Learning
 
 Hybrid Explainable AI for ransomware detection using Random Forest.
 
